@@ -1,0 +1,68 @@
+
+=== walking_slow_2: controlled ablation ===
+  robust-seconds IMU: noisy RMS=249.8  baseline RMS=323.7  IMU=(30004, 30)
+  fitting one strict global Ridge
+  fine-tuning one global model on cuda
+  fitting per-window variants on CPU (including evaluation windows)
+    per-window models: 30/119
+    per-window models: 60/119
+    per-window models: 90/119
+    per-window models: 119/119
+                      method postprocess  temporal_loss  frequency_loss  d_psd_proxy  d_alpha_proxy  emg_index
+                         raw        none       0.004426     2850.044373  1220.042300     292.070740   0.211918
+                         raw     unified       0.344215      437.682542   850.131673       7.695705   0.016922
+       per_window_ridge_adam        none       0.775498      436.622136    32.915788       1.762469   1.503677
+       per_window_ridge_adam     unified       0.912799        1.022626     1.248561       0.891609   0.120625
+       per_window_ridge_only        none       0.774879      436.236949    32.888915       1.790712   1.505126
+       per_window_ridge_only     unified       0.911626        0.806933     0.955931       0.889562   0.121895
+     global_ridge_train_only        none       0.105355     2695.417737   852.035375     293.722268   0.207838
+     global_ridge_train_only     unified       0.498130      286.318709   432.412893       8.164771   0.016384
+global_ridge_adam_train_only        none       0.105325     2695.115096   853.023851     293.918665   0.207878
+global_ridge_adam_train_only     unified       0.497533      286.983386   434.785694       8.147313   0.016403
+  elapsed=15.46s
+
+=== walking_medium_3: controlled ablation ===
+  robust-seconds IMU: noisy RMS=550.9  baseline RMS=323.7  IMU=(30000, 30)
+  fitting one strict global Ridge
+  fine-tuning one global model on cuda
+  fitting per-window variants on CPU (including evaluation windows)
+    per-window models: 30/119
+    per-window models: 60/119
+    per-window models: 90/119
+    per-window models: 119/119
+                      method postprocess  temporal_loss  frequency_loss  d_psd_proxy  d_alpha_proxy  emg_index
+                         raw        none       0.729713     5503.891914  6065.156218     342.559504   0.159815
+                         raw     unified       0.271206     1727.645076  3952.493104       9.520893   0.014079
+       per_window_ridge_adam        none       0.790953      324.436581    26.958175       2.934469   1.143418
+       per_window_ridge_adam     unified       0.912545        1.277164     1.583006       0.851759   0.102238
+       per_window_ridge_only        none       0.790261      326.706247    27.180226       2.949386   1.130026
+       per_window_ridge_only     unified       0.912645        0.892304     1.022982       0.852680   0.101761
+     global_ridge_train_only        none       0.757763     6326.408998  6309.672729     310.959460   0.148761
+     global_ridge_train_only     unified       0.190391     1646.876506  3510.508681      10.064251   0.013667
+global_ridge_adam_train_only        none       0.755880     6314.813942  6305.198792     310.541193   0.148851
+global_ridge_adam_train_only     unified       0.188751     1642.849206  3505.780728      10.039156   0.013678
+  elapsed=11.19s
+
+=== walking_fast_4: controlled ablation ===
+  robust-seconds IMU: noisy RMS=933.5  baseline RMS=323.7  IMU=(30007, 30)
+  fitting one strict global Ridge
+  fine-tuning one global model on cuda
+  fitting per-window variants on CPU (including evaluation windows)
+    per-window models: 30/119
+    per-window models: 60/119
+    per-window models: 90/119
+    per-window models: 119/119
+                      method postprocess  temporal_loss  frequency_loss  d_psd_proxy  d_alpha_proxy  emg_index
+                         raw        none       1.941255    19191.177396 16753.858202    1379.452008   0.203093
+                         raw     unified       1.019569     4071.953060 10348.655917      75.475374   0.018081
+       per_window_ridge_adam        none       0.521775     2137.620418   179.266011      11.714556   1.156028
+       per_window_ridge_adam     unified       0.860572        4.795500     2.046084       0.456783   0.194417
+       per_window_ridge_only        none       0.522722     2136.843743   179.308170      11.783603   1.155790
+       per_window_ridge_only     unified       0.863260        4.395566     1.498241       0.449811   0.194503
+     global_ridge_train_only        none       1.930903    20903.952178 15014.154227    2147.248300   0.179423
+     global_ridge_train_only     unified       0.776625     3089.352148  7010.824340     116.103699   0.015044
+global_ridge_adam_train_only        none       1.929537    20885.846815 15000.776154    2144.051223   0.179527
+global_ridge_adam_train_only     unified       0.776023     3086.816639  7005.511227     115.941132   0.015048
+  elapsed=10.76s
+
+Saved controlled ablation outputs to results\corrected_alignment_ablation

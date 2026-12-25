@@ -1,0 +1,44 @@
+
+=== walking_slow_2: motion gating ===
+  robust-seconds IMU: noisy RMS=249.8  baseline RMS=323.7  IMU=(30004, 30)
+    variant   postprocess  frequency_loss  d_psd_proxy  emg_index  change_rms_low_motion  change_rms_high_motion
+        raw          none     2850.044373  1220.042300   0.211918               0.000000                0.000000
+  always_on          none     2688.875053   834.486480   0.206581             125.345494              149.088968
+  always_on       unified      279.401673   416.514645   0.016168             307.684898              180.450983
+ model_soft          none     2736.399006   958.274860   0.210304              19.427118              116.741925
+ model_soft       unified      339.810844   575.369012   0.016616             284.803366              159.657686
+ model_hard          none     2751.260469   964.274686   0.208943               0.000000              141.852714
+ model_hard       unified      343.107871   574.597553   0.016422             283.760313              174.233864
+output_soft unified_blend     2105.057659   828.233637   0.225465              44.924696              141.475700
+output_hard unified_blend     2596.134019   874.212659   0.230917               0.000000              174.101590
+  elapsed=0.68s
+
+=== walking_medium_3: motion gating ===
+  robust-seconds IMU: noisy RMS=550.9  baseline RMS=323.7  IMU=(30000, 30)
+    variant   postprocess  frequency_loss  d_psd_proxy  emg_index  change_rms_low_motion  change_rms_high_motion
+        raw          none     5503.891914  6065.156218   0.159815               0.000000                0.000000
+  always_on          none     6478.140504  6373.512902   0.145760             341.276075              390.557813
+  always_on       unified     1691.427665  3566.399746   0.013422             460.422056              384.741169
+ model_soft          none     6146.240642  6117.590351   0.150701             175.629190              386.530278
+ model_soft       unified     1648.579798  3452.134333   0.013671             383.906467              381.523891
+ model_hard          none     6297.237055  6189.932657   0.148790             218.653826              390.557813
+ model_hard       unified     1707.655052  3519.359252   0.013349             394.366610              384.685132
+output_soft unified_blend     2508.138640  3992.627394   0.183529             238.109399              381.172545
+output_hard unified_blend     4466.651109  4216.317346   0.220900             243.091639              384.741169
+  elapsed=0.67s
+
+=== walking_fast_4: motion gating ===
+  robust-seconds IMU: noisy RMS=933.5  baseline RMS=323.7  IMU=(30007, 30)
+    variant   postprocess  frequency_loss  d_psd_proxy  emg_index  change_rms_low_motion  change_rms_high_motion
+        raw          none    19191.177396 16753.858202   0.203093               0.000000                0.000000
+  always_on          none    21555.783092 15524.034709   0.176399             645.594970              706.853960
+  always_on       unified     3185.712923  7347.038780   0.014718             889.736872              664.043999
+ model_soft          none    21041.700149 15710.176727   0.182147             483.826239              706.853960
+ model_soft       unified     3253.520211  7521.448963   0.015399             814.220821              663.811083
+ model_hard          none    21642.631695 15962.760769   0.177838             604.371538              706.853960
+ model_hard       unified     3289.258998  7598.770962   0.014885             865.467534              664.043999
+output_soft unified_blend     4679.620510  8447.248627   0.198220             653.806258              664.043999
+output_hard unified_blend     3544.756610  7881.388349   0.038689             857.468981              664.043999
+  elapsed=0.86s
+
+Saved 27 metric rows to results\motion_gating_corrected

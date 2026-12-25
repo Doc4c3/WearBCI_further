@@ -1,0 +1,20 @@
+{
+  "pandas_version": "3.1.2",
+  "row_count": 15,
+  "raw_duration_range_seconds": [
+    119.87,
+    119.991
+  ],
+  "official_duration_range_seconds": [
+    0.11987000005319715,
+    0.11999099981039762
+  ],
+  "official_nonzero_channels_after_1s": [
+    0
+  ],
+  "corrected_nonzero_channels_after_1s_per_six_channel_imu": [
+    6
+  ],
+  "nonzero_std_threshold": 1e-08,
+  "notice": "Compatibility issue observed in this environment; not asserted to occur in the authors' original environment."
+}

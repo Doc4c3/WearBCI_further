@@ -1,0 +1,44 @@
+
+=== walking_slow_2: clipping threshold source ===
+  robust-seconds IMU: noisy RMS=249.8  baseline RMS=323.7  IMU=(30004, 30)
+    train-only per-window: 30/83
+    train-only per-window: 60/83
+    train-only per-window: 83/83
+     state  temporal_loss  frequency_loss  d_psd_proxy  d_alpha_proxy  emg_index
+      none       0.775498      436.622136    32.915788       1.762469   1.503677
+clip_train       0.920451       18.869652     2.524046       0.054678   0.354931
+ clip_eval       0.912338       23.600699     3.016545       0.032406   0.394701
+ median_sg       0.912799        1.022626     1.248561       0.891609   0.120625
+full_train       0.943579        1.081255     1.138163       0.943986   0.031240
+ full_eval       0.938169        1.092264     1.235898       0.943374   0.034940
+  elapsed=9.35s
+
+=== walking_medium_3: clipping threshold source ===
+  robust-seconds IMU: noisy RMS=550.9  baseline RMS=323.7  IMU=(30000, 30)
+    train-only per-window: 30/83
+    train-only per-window: 60/83
+    train-only per-window: 83/83
+     state  temporal_loss  frequency_loss  d_psd_proxy  d_alpha_proxy  emg_index
+      none       0.790953      324.436581    26.958175       2.934469   1.143418
+clip_train       0.891093       56.171221     6.061524       0.909149   0.502747
+ clip_eval       0.890352       55.591558     5.985640       0.799059   0.506672
+ median_sg       0.912545        1.277164     1.583006       0.851759   0.102238
+full_train       0.938053        1.347995     1.545121       0.901517   0.043064
+ full_eval       0.936052        1.358923     1.594547       0.909182   0.044092
+  elapsed=6.71s
+
+=== walking_fast_4: clipping threshold source ===
+  robust-seconds IMU: noisy RMS=933.5  baseline RMS=323.7  IMU=(30007, 30)
+    train-only per-window: 30/83
+    train-only per-window: 60/83
+    train-only per-window: 83/83
+     state  temporal_loss  frequency_loss  d_psd_proxy  d_alpha_proxy  emg_index
+      none       0.521775     2137.620418   179.266011      11.714556   1.156028
+clip_train       0.831724      158.106509    17.285206       8.081137   0.675635
+ clip_eval       0.842052      132.993331    14.892115       7.211548   0.634084
+ median_sg       0.860572        4.795500     2.046084       0.456783   0.194417
+full_train       0.930111        1.570027     1.890884       0.478724   0.060899
+ full_eval       0.930554        1.543733     1.861402       0.499603   0.057447
+  elapsed=6.80s
+
+Saved 90 metric rows to results\corrected_clipping_threshold_source

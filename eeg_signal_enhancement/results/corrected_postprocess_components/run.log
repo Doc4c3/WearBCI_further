@@ -1,0 +1,38 @@
+
+=== walking_slow_2: eight post-processing states ===
+         state  temporal_loss  frequency_loss  d_psd_proxy  d_alpha_proxy  emg_index
+          none       0.775498      436.622136    32.915788       1.762469   1.503677
+          clip       0.912338       23.600699     3.016545       0.032406   0.394701
+        median       0.839601      126.902955    12.454126       1.300987   0.600923
+            sg       0.911199        1.439105     1.238864       0.869674   0.379593
+   clip_median       0.917048       14.924264     2.737571       0.001045   0.195476
+       clip_sg       0.938827        1.059582     1.216605       0.943368   0.068551
+     median_sg       0.912799        1.022626     1.248561       0.891609   0.120625
+clip_median_sg       0.938169        1.092264     1.235898       0.943374   0.034940
+  elapsed=0.53s
+
+=== walking_medium_3: eight post-processing states ===
+         state  temporal_loss  frequency_loss  d_psd_proxy  d_alpha_proxy  emg_index
+          none       0.790953      324.436581    26.958175       2.934469   1.143418
+          clip       0.890352       55.591558     5.985640       0.799059   0.506672
+        median       0.850480       95.743919    11.234550       2.115595   0.446674
+            sg       0.911465        1.482550     1.545148       0.811929   0.285860
+   clip_median       0.900416       32.743070     4.935182       0.925851   0.244418
+       clip_sg       0.936250        1.287586     1.533508       0.915575   0.094652
+     median_sg       0.912545        1.277164     1.583006       0.851759   0.102238
+clip_median_sg       0.936052        1.358923     1.594547       0.909182   0.044092
+  elapsed=0.51s
+
+=== walking_fast_4: eight post-processing states ===
+         state  temporal_loss  frequency_loss  d_psd_proxy  d_alpha_proxy  emg_index
+          none       0.521775     2137.620418   179.266011      11.714556   1.156028
+          clip       0.842052      132.993331    14.892115       7.211548   0.634084
+        median       0.628165     1037.486743   103.250030       8.357165   0.695225
+            sg       0.857891        7.511323     2.159077       0.404832   0.316296
+   clip_median       0.860875       80.570234    12.890773       7.548625   0.345673
+       clip_sg       0.930889        1.428625     1.790784       0.519165   0.112221
+     median_sg       0.860572        4.795500     2.046084       0.456783   0.194417
+clip_median_sg       0.930554        1.543733     1.861402       0.499603   0.057447
+  elapsed=0.77s
+
+Saved 120 metric rows to results\corrected_postprocess_components

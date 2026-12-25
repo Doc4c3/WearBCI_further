@@ -1,0 +1,70 @@
+{
+  "protocol": "Ridge-only roll versus zero-pad lag ablation; per-window and strict global scopes",
+  "imu_time_alignment": "datetime.total_seconds",
+  "source_results": "results\\corrected_alignment_ablation",
+  "lag_definition": "same LAG_MS=250, LAG_STEP=15 and feature ordering; only boundary values differ",
+  "roll_boundary": "np.roll wraps samples from the opposite end of each 2-second window",
+  "zero_boundary": "zeros replace samples that would otherwise wrap; interior shifted samples identical",
+  "postprocess": "none and median(kernel=5) -> Savitzky-Golay(51,3); no clipping",
+  "adam": "omitted because prior controlled experiment showed negligible impact",
+  "reference": "baseline_quiet.csv; quiet reference only, eyes-closed status unverified",
+  "proxy_metric_notice": "Local proxies; absolute values not comparable with paper Table 2",
+  "packages": {
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.10.0"
+  },
+  "tasks": {
+    "walking_slow_2": {
+      "n_samples": 30004,
+      "n_train": 21002,
+      "n_eval": 9002,
+      "train_window_count": 83,
+      "all_window_count": 119,
+      "train_end_max": 21000,
+      "evaluation_start": 21002,
+      "window_samples": 500,
+      "hop_samples": 250,
+      "lag_min_samples": -62,
+      "lag_max_samples": 62,
+      "lag_step_samples": 3,
+      "feature_count": 1260,
+      "elapsed_seconds": 10.411150900000393
+    },
+    "walking_medium_3": {
+      "n_samples": 30000,
+      "n_train": 21000,
+      "n_eval": 9000,
+      "train_window_count": 83,
+      "all_window_count": 119,
+      "train_end_max": 21000,
+      "evaluation_start": 21000,
+      "window_samples": 500,
+      "hop_samples": 250,
+      "lag_min_samples": -62,
+      "lag_max_samples": 62,
+      "lag_step_samples": 3,
+      "feature_count": 1260,
+      "elapsed_seconds": 10.346273200000724
+    },
+    "walking_fast_4": {
+      "n_samples": 30007,
+      "n_train": 21004,
+      "n_eval": 9003,
+      "train_window_count": 83,
+      "all_window_count": 119,
+      "train_end_max": 21000,
+      "evaluation_start": 21004,
+      "window_samples": 500,
+      "hop_samples": 250,
+      "lag_min_samples": -62,
+      "lag_max_samples": 62,
+      "lag_step_samples": 3,
+      "feature_count": 1260,
+      "elapsed_seconds": 9.353783300000032
+    }
+  },
+  "total_elapsed_seconds": 30.1461831000006
+}

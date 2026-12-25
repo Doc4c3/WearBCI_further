@@ -1,0 +1,57 @@
+Lag-feature self-test passed: shape, interior identity, and boundary differences.
+
+=== walking_slow_2: lag boundary ablation ===
+  robust-seconds IMU: noisy RMS=249.8  baseline RMS=323.7  IMU=(30004, 30)
+  fitting global roll Ridge
+  fitting global zero Ridge
+    per-window lag modes: 40/119
+    per-window lag modes: 80/119
+    per-window lag modes: 119/119
+               method postprocess  temporal_loss  frequency_loss  d_psd_proxy  emg_index
+per_window_roll_ridge        none       0.774879      436.236701    32.888896   1.505125
+per_window_roll_ridge     unified       0.911626        0.806932     0.955930   0.121895
+per_window_zero_ridge        none       0.779393      418.798939    31.313942   1.563355
+per_window_zero_ridge     unified       0.911989        0.792013     0.964778   0.128888
+    global_roll_ridge        none       0.105355     2695.417745   852.035376   0.207838
+    global_roll_ridge     unified       0.498130      286.318710   432.412893   0.016384
+    global_zero_ridge        none       0.109616     2688.875053   834.486480   0.206581
+    global_zero_ridge     unified       0.504982      279.401673   416.514645   0.016168
+  elapsed=10.41s
+
+=== walking_medium_3: lag boundary ablation ===
+  robust-seconds IMU: noisy RMS=550.9  baseline RMS=323.7  IMU=(30000, 30)
+  fitting global roll Ridge
+  fitting global zero Ridge
+    per-window lag modes: 40/119
+    per-window lag modes: 80/119
+    per-window lag modes: 119/119
+               method postprocess  temporal_loss  frequency_loss  d_psd_proxy  emg_index
+per_window_roll_ridge        none       0.790261      326.705905    27.180191   1.130026
+per_window_roll_ridge     unified       0.912645        0.892304     1.022981   0.101761
+per_window_zero_ridge        none       0.799423      298.991596    24.301243   1.184313
+per_window_zero_ridge     unified       0.913696        0.855296     1.000184   0.104890
+    global_roll_ridge        none       0.757763     6326.408972  6309.672732   0.148761
+    global_roll_ridge     unified       0.190391     1646.876514  3510.508695   0.013667
+    global_zero_ridge        none       0.771102     6478.140504  6373.512902   0.145760
+    global_zero_ridge     unified       0.201650     1691.427665  3566.399746   0.013422
+  elapsed=10.35s
+
+=== walking_fast_4: lag boundary ablation ===
+  robust-seconds IMU: noisy RMS=933.5  baseline RMS=323.7  IMU=(30007, 30)
+  fitting global roll Ridge
+  fitting global zero Ridge
+    per-window lag modes: 40/119
+    per-window lag modes: 80/119
+    per-window lag modes: 119/119
+               method postprocess  temporal_loss  frequency_loss  d_psd_proxy  emg_index
+per_window_roll_ridge        none       0.522722     2136.837208   179.307690   1.155786
+per_window_roll_ridge     unified       0.863260        4.395553     1.498239   0.194502
+per_window_zero_ridge        none       0.527965     2095.407970   175.771783   1.168641
+per_window_zero_ridge     unified       0.864673        4.210663     1.382113   0.198789
+    global_roll_ridge        none       1.930903    20903.952329 15014.154550   0.179423
+    global_roll_ridge     unified       0.776625     3089.352140  7010.824385   0.015044
+    global_zero_ridge        none       1.985219    21555.783092 15524.034709   0.176399
+    global_zero_ridge     unified       0.809473     3185.712923  7347.038780   0.014718
+  elapsed=9.35s
+
+Saved 30 metric rows to results\lag_boundary_corrected

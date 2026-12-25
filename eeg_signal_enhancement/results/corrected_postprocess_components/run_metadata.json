@@ -1,0 +1,97 @@
+{
+  "protocol": "full 2^3 factorial of clip -> median -> Savitzky-Golay; no retraining",
+  "source": "saved raw reconstructions from results\\corrected_alignment_ablation",
+  "imu_time_alignment": "corrected seconds loader",
+  "operation_order": "clip, then median(kernel=5), then Savitzky-Golay(window=51, poly=3)",
+  "states": [
+    {
+      "state": "none",
+      "clip": false,
+      "median": false,
+      "sg": false
+    },
+    {
+      "state": "clip",
+      "clip": true,
+      "median": false,
+      "sg": false
+    },
+    {
+      "state": "median",
+      "clip": false,
+      "median": true,
+      "sg": false
+    },
+    {
+      "state": "sg",
+      "clip": false,
+      "median": false,
+      "sg": true
+    },
+    {
+      "state": "clip_median",
+      "clip": true,
+      "median": true,
+      "sg": false
+    },
+    {
+      "state": "clip_sg",
+      "clip": true,
+      "median": false,
+      "sg": true
+    },
+    {
+      "state": "median_sg",
+      "clip": false,
+      "median": true,
+      "sg": true
+    },
+    {
+      "state": "clip_median_sg",
+      "clip": true,
+      "median": true,
+      "sg": true
+    }
+  ],
+  "clipping_rule": "each signal's own evaluation-segment 2nd/98th percentiles",
+  "clipping_warning": "All states containing clipping are evaluation-adaptive diagnostics, not strict deployment metrics. No-clip states do not estimate evaluation-distribution parameters.",
+  "main_effect_definition": "Mean metric with component enabled minus mean with it disabled, averaging over the four combinations of the other two components; effects need not be additive.",
+  "reference": "baseline_quiet.csv; quiet reference only, eyes-closed status unverified",
+  "proxy_metric_notice": "Local proxies; absolute values are not comparable with paper Table 2",
+  "packages": {
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1"
+  },
+  "tasks": {
+    "walking_slow_2": {
+      "source_file": "results\\corrected_alignment_ablation\\walking_slow_2_signals.csv",
+      "source_sha256": "2b8829b7274a760958d2399f01fc2d58a159af15bed9529bea8ec2fed0e7adcc",
+      "n_eval": 9002,
+      "method_count": 5,
+      "state_count": 8,
+      "metric_row_count": 40,
+      "elapsed_seconds": 0.5304759999999078
+    },
+    "walking_medium_3": {
+      "source_file": "results\\corrected_alignment_ablation\\walking_medium_3_signals.csv",
+      "source_sha256": "5d565f87e8c29cabce4504c7e4f69bafeeb4d88a92a2f62f83318800429eb05b",
+      "n_eval": 9000,
+      "method_count": 5,
+      "state_count": 8,
+      "metric_row_count": 40,
+      "elapsed_seconds": 0.5060931999996683
+    },
+    "walking_fast_4": {
+      "source_file": "results\\corrected_alignment_ablation\\walking_fast_4_signals.csv",
+      "source_sha256": "54f421eeaa40dcbc82988dc407b47593354fa858d05d92219dc83897f61eb369",
+      "n_eval": 9003,
+      "method_count": 5,
+      "state_count": 8,
+      "metric_row_count": 40,
+      "elapsed_seconds": 0.7700820000000022
+    }
+  },
+  "total_elapsed_seconds": 3.6164340000004813
+}

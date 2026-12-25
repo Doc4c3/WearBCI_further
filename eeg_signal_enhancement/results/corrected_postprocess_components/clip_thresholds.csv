@@ -1,0 +1,16 @@
+task,method,clip_lo_eval_diagnostic,clip_hi_eval_diagnostic
+walking_slow_2,raw,-448.56339404710934,642.48931215284472
+walking_slow_2,per_window_ridge_adam,-52.413988926605079,79.448601845708964
+walking_slow_2,per_window_ridge_only,-52.571476302691337,78.919833911956815
+walking_slow_2,global_ridge_train_only,-429.87612973168598,493.09786852631015
+walking_slow_2,global_ridge_adam_train_only,-430.53351447466923,495.70952614145887
+walking_medium_3,raw,-1019.7419610836029,1197.5981323134704
+walking_medium_3,per_window_ridge_adam,-87.060065224104108,100.19746308600536
+walking_medium_3,per_window_ridge_only,-86.563294919173373,96.804590646158545
+walking_medium_3,global_ridge_train_only,-1216.3275460904961,1034.1530327080804
+walking_medium_3,global_ridge_adam_train_only,-1216.8002883594161,1032.8734621199333
+walking_fast_4,raw,-1372.7765414103108,2009.47838028047
+walking_fast_4,per_window_ridge_adam,-128.52619855989502,159.95957955297374
+walking_fast_4,per_window_ridge_only,-130.85152590222754,158.69291913556802
+walking_fast_4,global_ridge_train_only,-1881.7698883159717,1552.1231832859005
+walking_fast_4,global_ridge_adam_train_only,-1878.6663869305853,1552.3540460769591

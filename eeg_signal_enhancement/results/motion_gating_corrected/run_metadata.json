@@ -1,0 +1,67 @@
+{
+  "protocol": "strict global zero-padded Ridge with train-calibrated motion gates",
+  "imu_time_alignment": "corrected datetime.total_seconds loader",
+  "source_results": "results\\lag_boundary_corrected",
+  "activity": "IMU channels divided by training-only per-channel STD; mean squared across channels; one-second uniform smoothing; square root",
+  "soft_gate": "clip((activity - train_q25)/(train_q75 - train_q25), 0, 1)",
+  "hard_gate": "1 when activity >= train_q50, otherwise 0",
+  "model_gate": "raw - gate * predicted_artifact, followed by median+SG everywhere",
+  "output_gate": "raw + gate * (always_on_unified - raw); bypasses full enhancement at gate=0",
+  "low_high_stratification": "post-hoc split at evaluation activity median; never used to fit gates",
+  "reference": "baseline_quiet.csv; quiet reference only, eyes-closed status unverified",
+  "proxy_metric_notice": "Local proxies; absolute values not comparable with paper Table 2",
+  "packages": {
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1"
+  },
+  "tasks": {
+    "walking_slow_2": {
+      "n_samples": 30004,
+      "n_train": 21002,
+      "n_eval": 9002,
+      "activity_training_range": "first 70% only",
+      "activity_smoothing_samples": 250,
+      "gate_quantiles_train": [
+        0.870061579888461,
+        0.9095599847534799,
+        0.9635144510893545,
+        1.0623388120825827
+      ],
+      "evaluation_start": 21002,
+      "elapsed_seconds": 0.6816705999999613
+    },
+    "walking_medium_3": {
+      "n_samples": 30000,
+      "n_train": 21000,
+      "n_eval": 9000,
+      "activity_training_range": "first 70% only",
+      "activity_smoothing_samples": 250,
+      "gate_quantiles_train": [
+        0.916075118632878,
+        0.9646846080384783,
+        1.0042746374220686,
+        1.0667672893663669
+      ],
+      "evaluation_start": 21000,
+      "elapsed_seconds": 0.6698658999994223
+    },
+    "walking_fast_4": {
+      "n_samples": 30007,
+      "n_train": 21004,
+      "n_eval": 9003,
+      "activity_training_range": "first 70% only",
+      "activity_smoothing_samples": 250,
+      "gate_quantiles_train": [
+        0.9496901886816485,
+        0.9863064463304343,
+        1.0399819186982961,
+        1.094049612459856
+      ],
+      "evaluation_start": 21004,
+      "elapsed_seconds": 0.8598474999998871
+    }
+  },
+  "total_elapsed_seconds": 2.242228900000555
+}

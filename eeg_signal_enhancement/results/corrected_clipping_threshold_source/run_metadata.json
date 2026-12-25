@@ -1,0 +1,103 @@
+{
+  "protocol": "same evaluation reconstruction; train-only vs evaluation-adaptive 2nd/98th clipping",
+  "imu_time_alignment": "datetime.total_seconds",
+  "source_results": "results\\corrected_alignment_ablation",
+  "states": [
+    {
+      "state": "none",
+      "threshold_source": "none",
+      "median": false,
+      "sg": false
+    },
+    {
+      "state": "clip_train",
+      "threshold_source": "train",
+      "median": false,
+      "sg": false
+    },
+    {
+      "state": "clip_eval",
+      "threshold_source": "eval",
+      "median": false,
+      "sg": false
+    },
+    {
+      "state": "median_sg",
+      "threshold_source": "none",
+      "median": true,
+      "sg": true
+    },
+    {
+      "state": "full_train",
+      "threshold_source": "train",
+      "median": true,
+      "sg": true
+    },
+    {
+      "state": "full_eval",
+      "threshold_source": "eval",
+      "median": true,
+      "sg": true
+    }
+  ],
+  "train_threshold_protocol": "Complete 2-second windows fully inside first 70%; Hann overlap-add; only valid positive-weight training samples used for percentiles",
+  "eval_threshold_protocol": "Each saved evaluation reconstruction's own 2nd/98th percentiles",
+  "no_leak_scope": "Train thresholds use no evaluation samples. Evaluation-adaptive arms are diagnostic and not strict deployment results.",
+  "optimism_definition": "train-threshold metric minus eval-threshold metric; positive means eval-adaptive clipping gives a lower (apparently better) value",
+  "reference": "baseline_quiet.csv; quiet reference only, eyes-closed status unverified",
+  "proxy_metric_notice": "Local proxies; absolute values not comparable with paper Table 2",
+  "random_seed": 0,
+  "packages": {
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.10.0",
+    "torch": "2.14.1+cu126"
+  },
+  "tasks": {
+    "walking_slow_2": {
+      "n_samples": 30004,
+      "n_train": 21002,
+      "n_eval": 9002,
+      "train_window_count": 83,
+      "train_start_max": 20500,
+      "train_end_max": 21000,
+      "evaluation_start": 21002,
+      "model_threshold_valid_samples": 20998,
+      "raw_threshold_samples": 21002,
+      "train_threshold_protocol": "2nd/98th percentiles of OLA reconstruction from complete train-only windows; zero-Hann-weight samples excluded; raw uses all training samples",
+      "evaluation_reconstruction": "reused unchanged from results\\corrected_alignment_ablation",
+      "elapsed_seconds": 9.352972200000295
+    },
+    "walking_medium_3": {
+      "n_samples": 30000,
+      "n_train": 21000,
+      "n_eval": 9000,
+      "train_window_count": 83,
+      "train_start_max": 20500,
+      "train_end_max": 21000,
+      "evaluation_start": 21000,
+      "model_threshold_valid_samples": 20998,
+      "raw_threshold_samples": 21000,
+      "train_threshold_protocol": "2nd/98th percentiles of OLA reconstruction from complete train-only windows; zero-Hann-weight samples excluded; raw uses all training samples",
+      "evaluation_reconstruction": "reused unchanged from results\\corrected_alignment_ablation",
+      "elapsed_seconds": 6.706355299999814
+    },
+    "walking_fast_4": {
+      "n_samples": 30007,
+      "n_train": 21004,
+      "n_eval": 9003,
+      "train_window_count": 83,
+      "train_start_max": 20500,
+      "train_end_max": 21000,
+      "evaluation_start": 21004,
+      "model_threshold_valid_samples": 20998,
+      "raw_threshold_samples": 21004,
+      "train_threshold_protocol": "2nd/98th percentiles of OLA reconstruction from complete train-only windows; zero-Hann-weight samples excluded; raw uses all training samples",
+      "evaluation_reconstruction": "reused unchanged from results\\corrected_alignment_ablation",
+      "elapsed_seconds": 6.802068599999984
+    }
+  },
+  "total_elapsed_seconds": 24.427649799999926
+}

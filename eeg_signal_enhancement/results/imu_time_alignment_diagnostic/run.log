@@ -1,0 +1,36 @@
+            task    imu_part datetime_dtype  raw_duration_seconds  official_converted_duration_seconds  corrected_duration_seconds  official_nonzero_std_channels_after_1s  corrected_nonzero_std_channels_after_1s  official_max_channel_std_after_1s  corrected_min_channel_std_after_1s  official_max_channel_std_full  corrected_min_channel_std_full
+  walking_slow_2        head datetime64[us]               119.960                             0.119960                     119.960                                       0                                        6                       8.501644e-12                            0.070086                       0.620490                        0.070317
+  walking_slow_2  left_wrist datetime64[us]               119.962                             0.119962                     119.962                                       0                                        6                       1.912071e-11                            0.061422                       3.537725                        0.067849
+  walking_slow_2 right_wrist datetime64[us]               119.991                             0.119991                     119.991                                       0                                        6                       1.962519e-11                            0.046252                       3.166009                        0.046223
+  walking_slow_2  left_ankle datetime64[us]               119.962                             0.119962                     119.962                                       0                                        6                       2.345502e-11                            0.137155                       3.750733                        0.137100
+  walking_slow_2 right_ankle datetime64[us]               119.871                             0.119871                     119.871                                       0                                        6                       6.451728e-12                            0.128431                       6.266817                        0.128493
+walking_medium_3        head datetime64[us]               119.959                             0.119959                     119.959                                       0                                        6                       9.688250e-12                            0.114765                       0.758015                        0.114456
+walking_medium_3  left_wrist datetime64[us]               119.962                             0.119962                     119.962                                       0                                        6                       4.829914e-12                            0.058537                       3.134282                        0.058742
+walking_medium_3 right_wrist datetime64[us]               119.930                             0.119930                     119.930                                       0                                        6                       3.669953e-11                            0.066821                       3.174503                        0.066779
+walking_medium_3  left_ankle datetime64[us]               119.932                             0.119932                     119.932                                       0                                        6                       2.458478e-11                            0.164479                       3.936385                        0.164530
+walking_medium_3 right_ankle datetime64[us]               119.870                             0.119870                     119.870                                       0                                        6                       2.239631e-11                            0.162899                       5.602170                        0.162463
+  walking_fast_4        head datetime64[us]               119.981                             0.119981                     119.981                                       0                                        6                       3.382183e-12                            0.112976                       0.760006                        0.112936
+  walking_fast_4  left_wrist datetime64[us]               119.982                             0.119982                     119.982                                       0                                        6                       2.377476e-11                            0.090242                       5.004818                        0.090221
+  walking_fast_4 right_wrist datetime64[us]               119.921                             0.119921                     119.921                                       0                                        6                       1.257305e-11                            0.089200                       3.459556                        0.089424
+  walking_fast_4  left_ankle datetime64[us]               119.950                             0.119950                     119.950                                       0                                        6                       4.101253e-11                            0.190917                       5.949562                        0.190877
+  walking_fast_4 right_ankle datetime64[us]               119.893                             0.119893                     119.893                                       0                                        6                       5.186962e-11                            0.208253                       7.084572                        0.208374
+{
+  "pandas_version": "3.1.2",
+  "row_count": 15,
+  "raw_duration_range_seconds": [
+    119.87,
+    119.991
+  ],
+  "official_duration_range_seconds": [
+    0.11987000005319715,
+    0.11999099981039762
+  ],
+  "official_nonzero_channels_after_1s": [
+    0
+  ],
+  "corrected_nonzero_channels_after_1s_per_six_channel_imu": [
+    6
+  ],
+  "nonzero_std_threshold": 1e-08,
+  "notice": "Compatibility issue observed in this environment; not asserted to occur in the authors' original environment."
+}
